@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+pydantic-settings
+chromadb
+langchain
+langchain-community
+langchain-text-splitters
+google-generativeai
+sentence-transformers
+pypdf
+python-docx
+tiktoken

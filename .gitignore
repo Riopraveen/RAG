@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+env/
+
+# Data
+uploads/*
+!uploads/.gitkeep
+chroma_db/*
+!chroma_db/.gitkeep
+backend/chroma_db/
+
+# Frontend Build
+frontend/dist/
+frontend/build_err.txt
+frontend/build_err_plain.txt
+
+# Backend Temporary Files
+backend/chroma_data_view.json
+backend/chroma_output.txt
+backend/test_upload.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
